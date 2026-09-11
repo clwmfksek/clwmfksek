@@ -7,7 +7,7 @@
 
 ## History
 Dongguk University MIS (2023.03 - 2024.06) <br>
-Dongguk University CSE (2024.07 -)
+Dongguk University CSAI (2024.07 -)
 
 동국대학교 중앙동아리 CAPS 총무부장 (2023.07 - 2024.01) && (2024.07-2025.01)<br>
 동국대학교 중앙동아리 CAPS 부회장 (2024.01 - 2024.07)<br>
