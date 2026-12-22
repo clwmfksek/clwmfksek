@@ -1,13 +1,9 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:51458D,100:9A8CD8&height=220&section=header&text=HyoHwan%20Shin&fontSize=48&fontColor=FFFFFF&fontAlignY=40" alt="HyoHwan Shin" />
+<img width="100%" src="./career-graph.svg" alt="HyoHwan Shin — Career graph: Dongguk University, CAPS, BuddyLabs, StartPlan, RegimenHub, Candy Factory" />
 
-### 신효환 | HyoHwan Shin
-
-Dongguk University · Computer Science & AI
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-Notion-7469B6?style=for-the-badge&logo=notion&logoColor=white)](https://app.notion.com/p/43db1697a692810b89abf4da80df81bb)
-[![Blog](https://img.shields.io/badge/Blog-Velog-20C997?style=for-the-badge&logo=velog&logoColor=white)](https://velog.io/@clwmfksek)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Notion-245E9B?style=for-the-badge&logo=notion&logoColor=white)](https://app.notion.com/p/43db1697a692810b89abf4da80df81bb)
+[![Blog](https://img.shields.io/badge/Blog-Velog-387C67?style=for-the-badge&logo=velog&logoColor=white)](https://velog.io/@clwmfksek)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fizzzzz/)
 
 </div>
@@ -80,11 +76,10 @@ Dongguk University · Computer Science & AI
 
 <div align="center">
   <a href="https://github.com/clwmfksek">
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=clwmfksek&show_icons=true&theme=transparent&title_color=7469B6&icon_color=7469B6&hide_border=true" alt="GitHub stats" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=clwmfksek&show_icons=true&theme=transparent&title_color=245E9B&icon_color=245E9B&hide_border=true" alt="GitHub stats" />
   </a>
   <a href="https://solved.ac/clwm0217">
     <img height="165" src="https://mazassumnida.wtf/api/v2/generate_badge?boj=clwm0217" alt="Solved.ac profile" />
   </a>
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:51458D,100:9A8CD8&height=100&section=footer" alt="" />

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="580" viewBox="0 0 1200 580" role="img" aria-labelledby="title desc">
+<title id="title">HyoHwan Shin — Career Graph</title>
+<desc id="desc">Dongguk University MIS and Computer Science &amp; AI, CAPS president, BuddyLabs development lead, RegimenHub and StartPlan client work, and Candy Factory.</desc>
+<style>
+:root{--bg:#f6f8fa;--edge:#d0d7de;--ink:#142b3d;--muted:#526678;--grid:#dce4eb;--main:#245e9b;--work:#387c67;--side:#b2793f;}
+@media(prefers-color-scheme:dark){:root{--bg:#161b22;--edge:#30363d;--ink:#f0f6fc;--muted:#9cabb9;--grid:#2c3846;--main:#79b8ff;--work:#62c4a0;--side:#e7b16c;}}
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;fill:var(--ink)}
+.mono{font-family:ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace;fill:var(--muted)}
+.muted{fill:var(--muted)} .title{font-size:51px;font-weight:700;letter-spacing:-1.2px}
+.label{font-size:22px;font-weight:600;text-anchor:middle}.date{font-size:17px;text-anchor:middle;fill:var(--muted)}
+.year{font-size:19px;text-anchor:middle;fill:var(--muted)}
+.track{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.node{fill:var(--bg);stroke-width:4}
+</style>
+<rect x="1" y="1" width="1198" height="578" rx="18" fill="var(--bg)" stroke="var(--edge)" stroke-width="2"/>
+<text x="44" y="47" class="mono" font-size="20">clwmfksek / career.git</text>
+<text x="1156" y="47" class="mono" font-size="18" text-anchor="end">PROFILE</text>
+<text x="44" y="109" class="title">HyoHwan Shin</text>
+<text x="46" y="148" font-size="23" class="muted">Dongguk University  /  Computer Science &amp; AI</text>
+<path d="M44 179 H1156" stroke="var(--edge)" stroke-width="1.5"/>
+<g stroke="var(--grid)" stroke-width="1">
+<path d="M103 224 V514 M362 224 V514 M621 224 V514 M930 224 V514"/>
+</g>
+<text x="103" y="212" class="mono year">2023</text><text x="362" y="212" class="mono year">2024</text><text x="621" y="212" class="mono year">2025</text><text x="930" y="212" class="mono year">2026</text>
+<path class="track" d="M103 291 H1131" stroke="var(--main)" stroke-width="5"/>
+<path class="track" d="M621 291 Q635 291 642 309 L665 384 Q670 397 690 397 H880 Q895 397 902 382 L924 311 Q930 291 950 291" stroke="var(--work)" stroke-width="4"/>
+<path class="track" d="M1034 291 Q1048 291 1048 307 V482 Q1048 498 1064 498 H1156" stroke="var(--side)" stroke-width="4"/>
+<g stroke="var(--main)" class="node"><circle cx="103" cy="291" r="9"/><circle cx="417" cy="291" r="9"/><circle cx="621" cy="291" r="9"/><circle cx="1000" cy="291" r="9"/></g>
+<g stroke="var(--work)" class="node"><circle cx="745" cy="397" r="9"/><circle cx="866" cy="397" r="9"/></g>
+<circle cx="1109" cy="498" class="node" stroke="var(--side)" r="9"/>
+<text x="103" y="266" class="label">MIS</text><text x="103" y="325" class="date">2023.03</text>
+<text x="417" y="266" class="label">CS &amp; AI</text><text x="417" y="325" class="date">2024.07</text>
+<text x="621" y="266" class="label">CAPS</text><text x="592" y="325" class="date">President</text>
+<text x="1000" y="266" class="label">BuddyLabs</text><text x="971" y="325" class="date">Dev lead</text>
+<text x="733" y="374" class="label">RegimenHub</text><text x="745" y="430" class="date">2025.08–09</text>
+<text x="873" y="374" class="label">StartPlan</text><text x="866" y="430" class="date">2025.11–12</text>
+<text x="1018" y="478" text-anchor="end" font-weight="600" font-size="22">Candy Factory</text><text x="1099" y="530" class="date">Release prep</text>
+<g class="mono" font-size="17">
+<path d="M45 545 H76" stroke="var(--main)" stroke-width="4" stroke-linecap="round"/><text x="87" y="551">main</text>
+<path d="M182 545 H213" stroke="var(--work)" stroke-width="4" stroke-linecap="round"/><text x="224" y="551">client-work</text>
+<path d="M383 545 H414" stroke="var(--side)" stroke-width="4" stroke-linecap="round"/><text x="425" y="551">side-projects</text>
+</g></svg>
