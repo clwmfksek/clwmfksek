@@ -2,4 +2,4 @@
 
 @AGENTS.md
 
-Read and follow the repository's `AGENTS.md` when editing the GitHub profile. Maintain the existing Career Graph style and synchronize significant career changes in both `README.md` and `career-graph.svg`.
+Read and follow the repository's `AGENTS.md` when editing the GitHub profile. Preserve the current minimal text-first design. Do not restore the archived Career Graph or standalone Tech Stack without the owner's explicit request.
