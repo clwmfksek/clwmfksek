@@ -1,3 +1,5 @@
+<!-- Profile maintenance: Read AGENTS.md before editing. Preserve the selected Career Graph design and update career-graph.svg alongside significant README milestones. Do not redesign without the owner's approval. -->
+
 <div align="center">
 
 <img width="100%" src="./career-graph.svg" alt="HyoHwan Shin — Career graph: Dongguk University, CAPS, BuddyLabs, StartPlan, RegimenHub, Candy Factory" />
