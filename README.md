@@ -2,8 +2,6 @@
 
 <div align="center">
 
-<img width="100%" src="./career-graph.svg" alt="HyoHwan Shin — Career graph: Dongguk University, CAPS, BuddyLabs, StartPlan, RegimenHub, Candy Factory" />
-
 ### 👋 안녕하세요, 신효환입니다!
 
 🎓 동국대학교 컴퓨터AI학부에서 공부하고 있습니다.<br />
@@ -13,6 +11,8 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-Notion-245E9B?style=for-the-badge&logo=notion&logoColor=white)](https://app.notion.com/p/43db1697a692810b89abf4da80df81bb)
 [![Blog](https://img.shields.io/badge/Blog-Velog-387C67?style=for-the-badge&logo=velog&logoColor=white)](https://velog.io/@clwmfksek)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hyohwan/)
+
+<img width="100%" src="./career-graph.svg" alt="HyoHwan Shin — Career graph: Dongguk University, CAPS, BuddyLabs, StartPlan, RegimenHub, Candy Factory" />
 
 </div>
 

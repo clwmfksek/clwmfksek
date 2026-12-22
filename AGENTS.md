@@ -6,11 +6,11 @@ This repository is the public GitHub profile of HyoHwan Shin (clwmfksek).
 
 The owner selected the Career Graph design on 2026-12-22. This is the established design, not a disposable template. A request to update profile information does **not** authorize a redesign.
 
-- Keep `career-graph.svg` as the first visual in `README.md`, referenced by a relative path. Do not replace it with a generic capsule banner, typing animation, unrelated card, or another theme.
+- Keep `career-graph.svg` immediately below the personal introduction and contact links in `README.md`, referenced by a relative path. Do not replace it with a generic capsule banner, typing animation, unrelated card, or another theme.
 - Preserve the Git-branch-inspired visual language: chronological year markers, connected round milestone nodes, clean typography, light/dark color schemes, and generous spacing.
 - Preserve the three tracks and their meaning: blue = main (education, leadership, career), green = client work, amber = side projects. Add tracks only if the owner requests a change to the visual system.
 - Keep the existing color palette and font styling. Do not add a standalone Tech Stack section or technology badge wall; the owner explicitly removed it. Mention specific technologies within experience or project descriptions when relevant. Extend the SVG viewBox or reposition nodes/labels when needed to avoid overlap. Do not squash the whole graphic or reduce text to an unreadable size.
-- Maintain visible, clickable Markdown links to the current Notion portfolio, Velog and LinkedIn below the SVG. Preserve useful existing sections and badges unless the owner asks to change them.
+- Maintain visible, clickable Markdown links to the current Notion portfolio, Velog and LinkedIn above the SVG. Preserve useful existing sections and badges unless the owner asks to change them.
 - Any change of design direction requires the owner's explicit approval.
 
 ## Updating the content
